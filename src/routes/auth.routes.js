@@ -1,7 +1,7 @@
 const express = require("express");
 const authRouter = express.Router();
-const authController = require("../src/controllers/auth.controller");
-const userModel = require("../src/models/user.model");
+const authController = require("../controllers/auth.controller");
+const userModel = require("../models/user.model");
 const crypto = require("crypto");
 const jwt = require("jsonwebtoken");
 
